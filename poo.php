@@ -26,7 +26,7 @@ class Producto {
     }
 
     // 4. Setters (Escritura con validación)
-    public function setPrecio(float $nuevoPrecio): void {
+    public function setPrecio(float $nuevoPrecio) {
         if ($nuevoPrecio < 0) {
             echo "Error: El precio no puede ser negativo.<br>";
         } else {

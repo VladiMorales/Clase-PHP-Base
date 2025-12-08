@@ -7,7 +7,7 @@
 </head>
 <body>
     
-    <form action="form.php" method="GET">
+    <form action="form.php" method="POST">
         <h3>Formulario Prueba</h3>
 
         <p>
@@ -23,8 +23,8 @@
     <div>
         <?php
             echo "<p>Datos en GET</p>";
-            echo $_GET['nombre'].'<br>';
-            echo $_GET['edad'];
+            echo $_POST['nombre'].'<br>';
+            echo $_POST['edad'];
         ?>
     </div>
 
